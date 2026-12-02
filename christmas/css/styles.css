@@ -45,7 +45,3 @@ a.et:hover::after {
   color: white;
   font-size: 16px;
 }
-
-.menu-item {
-  /*Tall enough to fit the floated photo.*/
-}

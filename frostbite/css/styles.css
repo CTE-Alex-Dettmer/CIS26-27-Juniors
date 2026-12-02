@@ -20,6 +20,7 @@ body {
   font-family: Arial, sans-serif;
   color: var(--color-dark);
   background-color: var(--color-dark);
+  margin: 0;
 }
 
 h1,
@@ -45,13 +46,20 @@ h2 {
    STEP 3: CENTER THE PAGE
    (We will write this together.)
    ---------------------------------------------------------- */
+.page {
 
+}
 
 /* ----------------------------------------------------------
    STEP 4: MENU ITEM BOXES
    (We will write this together.)
    ---------------------------------------------------------- */
-
+.menu-item {
+   min-height: 120px;
+   padding: 15px;
+   margin-bottom: 20px;
+   
+}
 
 /* ----------------------------------------------------------
    STEP 5: SPECIALS TABLE AND VISIT CALLOUTS
