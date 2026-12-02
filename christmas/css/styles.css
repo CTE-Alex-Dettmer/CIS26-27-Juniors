@@ -17,3 +17,35 @@
   font-weight: 400;
   font-style: normal;
 }
+
+body {
+  margin: 0;
+}
+
+.site-header {
+
+}
+
+.site-nav {
+
+}
+
+a:hover {
+  background-color: green;
+  color: white;
+}
+
+a.et:hover {
+  font-size: 0px;
+}
+
+a.et:hover::after {
+  content: attr(funny);
+  background-color: green;
+  color: white;
+  font-size: 16px;
+}
+
+.menu-item {
+  /*Tall enough to fit the floated photo.*/
+}

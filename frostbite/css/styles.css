@@ -1,0 +1,67 @@
+/* ==========================================================
+   Frostbite Cocoa Bar - styles.css (STARTER)
+   Guided walkthrough for zyBooks 4.7 (box model) and 4.8.
+   Each section is labeled with the walkthrough step that adds it.
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   STEP 1: COLORS AND TEXT (given in the starter, review of 4.8)
+   ---------------------------------------------------------- */
+:root {
+  --color-dark: #1d2b3a;      /* night sky */
+  --color-cocoa: #6d4c41;     /* hot chocolate */
+  --color-cream: #fdf6ec;     /* steamed milk */
+  --color-red: #b3262f;       /* candy cane */
+  --color-gold: #e9b44c;      /* warm light */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--color-dark);
+  background-color: var(--color-dark);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  color: var(--color-cocoa);
+  font-variant: small-caps;
+  font-size: 2rem;
+}
+
+
+/* ----------------------------------------------------------
+   STEP 2: HEADER AND NAV SPACING
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
+/* ----------------------------------------------------------
+   STEP 3: CENTER THE PAGE
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
+/* ----------------------------------------------------------
+   STEP 4: MENU ITEM BOXES
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
+/* ----------------------------------------------------------
+   STEP 5: SPECIALS TABLE AND VISIT CALLOUTS
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
+/* ----------------------------------------------------------
+   STEP 6: PHASE 2 PREVIEW - BOX-SIZING
+   (We will write this together.)
+   ---------------------------------------------------------- */
+
+
