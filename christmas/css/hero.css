@@ -1,3 +1,8 @@
+:root {
+    --color-tree: #005530;
+    --color-red: #880000;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +11,17 @@
 
 img {
     max-width: 100px;
-    display: block;
+}
+
+.home-logo {
+    background-color: var(--color-tree);
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    background-color: var(--color-tree);
+    display: flex;
 }
 
 .hero {
@@ -21,7 +36,7 @@ img {
     color: beige;
     background-color: black;
     background-image:
-        linear-gradient(rgba(150, 0, 0, 0.35), rgba(0, 150, 0, 0.55)),
+        linear-gradient(rgba(150, 0, 0, 0.35), rgba(0, 80, 0, 0.55)),
         url('../img/header.jpg');
     background-size: cover;
     background-position: center;
