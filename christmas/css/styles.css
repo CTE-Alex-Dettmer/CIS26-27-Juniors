@@ -30,6 +30,10 @@ body {
 
 }
 
+a {
+  color: darkgreen;
+}
+
 a:hover {
   background-color: green;
   color: white;
