@@ -28,6 +28,10 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: var(--color-tree);
+}
+
 img {
     max-width: 100px;
 }
@@ -90,4 +94,18 @@ li a {
 
 h1 {
     font-size: 128px;
+}
+
+#grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: 100px 200px;
+    gap: 5px 25px;
+}
+
+#grid-container > div {
+    text-align: center;
+    background-color: lightgreen;
+    border: 3px solid green;
+    padding: 20px;
 }
