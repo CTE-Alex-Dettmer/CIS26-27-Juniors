@@ -1,15 +1,60 @@
 1. AM4 Upgrade
-	This crap is expensive, sure, but the world is rapidly moving away from AM3 and AM3+ architecture. My CPU is the big bottleneck, and to upgrade it, I would literally require new RAM, a new motherboard, and likely a new PSU. But is it worth it? Yes. ~ $500-$800
+	This crap is expensive, sure, but the world is rapidly moving away from AM3 and AM3+ architecture. Is it worth it? Yes. ~ $500-$800
+
+		A full AM4 upgrade requires an AM4 processor, a supporting motherboard, and DDR4 RAM, all just for the computer part of it. However, this would probably also necessitate the purchase of a new PSU as well. This would definitely stack up fast, but it would make the computer run much, much better.
+
+	Features:
+
+		- significantly increased computer performance
+		- better program compatibility
+		- doesn't suck bad like 2012 hardware
 
 2. E-Kit Drum Replacements
     
 	While the shells we printed are great, they're falling apart day after day. One could blame this on me hitting them harder than the RAM crisis hitting gamers, but I digress. It would be nice to have the new hardware. ~ $700
 
+		Drums are a big thing to me. Of course, duh. However, this means I treat my drums about as nicely as I treat my PC's processor. In short, not very nicely. This has left the 3D-printed shells cracked, loosened, and in some places, just outright shattered, which lets the mesh heads loosen in and of themselves. This isn't a huge issue, since it's just triggers, but I would like to at least have drums I know I can whale on without fear of them copping out in the middle of practicing.
+
+	Features:
+
+		- proper dual-zone trigger for rim and head
+		- durability, so they don't break within half a year
+		- high quality
+
 3. PlayStation Portable
 
 	This is retro gaming in a bourgeoisie package. The PSP was one of the best handhelds back in 2004, and continues to be great today with refurbished units and plenty of modding made possible. $70-$200
+	
+		Okay, sure. PSPs aren't exactly bleeding edge handheld gaming technology, what with being 22 years old. But it's an important piece of technology's history in itself, as it was the first real (and really good) attempt Sony made at a handheld, following up with the Vita later. Plus, it simply feels rich to have a physical network switch instead of going into a settings menu and turning off network connections.
+
+	Features:
+
+		- physical network switch
+		- MS Pro Duo memory card support, allowing CFW installations (and yummy piracy)
+		- still plays decent games
 
 4. City of Evil (Avenged Sevenfold) CD
 
 	Physical media may be going out of style in some industries, but I for one would love nothing more than to have physical, permanent copies of my favorite music. ~ $7
 
+		Avenged Sevenfold is just a good band. It always has been, and I have yet to hear anything I don't like. And while I do already have their music downloaded in several places, I would still like to have the proper physical media, like I have for other albums.
+
+	Features:
+
+		- physical media (unfortunately optical, but it's fine)
+		- cool album cover on an actual CD case
+		- doesn't suck like subscription music streaming
+
+5. 7-Octave Keyboard
+	
+	While my current keyboard in my room is nice, I do find myself missing the lower octave that it lacks. This would fix that easily.
+
+		Perhaps it's not a necessity, but it's another one of those QOL gifts that makes practicing just a bit better. Without the extra octave, I find myself compensating by going up one, which just doesn't sound as good as a proper lower tone. 
+	
+	Features:
+
+		- extra sound range
+		- better sound as a whole
+		- letting me actually play a G0 instead of coping with a G1
+
+6. 
