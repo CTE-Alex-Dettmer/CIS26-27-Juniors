@@ -1,4 +1,5 @@
 1. AM4 Upgrade
+
 	This crap is expensive, sure, but the world is rapidly moving away from AM3 and AM3+ architecture. Is it worth it? Yes. ~ $500-$800
 
 		A full AM4 upgrade requires an AM4 processor, a supporting motherboard, and DDR4 RAM, all just for the computer part of it. However, this would probably also necessitate the purchase of a new PSU as well. This would definitely stack up fast, but it would make the computer run much, much better.
