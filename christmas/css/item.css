@@ -1,0 +1,57 @@
+:root {
+    /*Need 5 Colors Minimum*/
+}
+
+/*
+                RESET BOX TEMPLATE
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+/*
+                BASE TEXT PROPERTIES
+                    Body style: fonts, font-sizes, colors, backgrounds
+                    h1, h2, h3
+                    a, a:hover
+
+*/
+
+/*
+                FLEXBOX NAVIGATION
+                    Use flexbox layout rules
+                    Put logo on one side
+                    Links on the other side
+                    Get rid of UL bullets
+                    a:hover will come into play here
+                    Turn Santa Link into a button
+                    position: sticky; top: 0; z-index: 10;
+*/
+
+/*
+                HERO IMAGE
+                    Cover from one side to another
+                    Must use the same Hero image on al pages
+                    Add a gradient overlay so that text is easier to read
+*/
+
+/*
+                CSS GRID
+                Card Layout
+                    ID of wishlist
+                    A 3x3 grid
+                    Each cell will hold a Card
+                    Add a card hover effect with animation
+*/
+
+/*
+                FLEXBOX - Graphics Strip
+                    A 
+*/
