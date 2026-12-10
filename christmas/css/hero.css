@@ -94,6 +94,11 @@ li a {
         url('../img/header.jpg');
     background-size: cover;
     background-position: center;
+    mask-image: linear-gradient(
+                    to bottom,
+                    black 60%,
+                    transparent 100%
+                )
 }
 
 h1 {
