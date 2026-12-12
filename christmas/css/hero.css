@@ -82,6 +82,7 @@ img {
 
 li a {
     color: var(--color-red);
+    text-decoration: none;
 }
 
 #navigation li.home {
@@ -139,10 +140,9 @@ h1 {
     box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
 }
 
-.card img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+.card {
+    display: flex;
+    align-items: space-between;
 }
 
 .card-body {
@@ -155,7 +155,6 @@ h1 {
 }
 
 .card h3 {
-    color: gold;
     font-size: 2rem;
 }
 
