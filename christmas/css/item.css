@@ -1,10 +1,10 @@
 :root {
-    /*Need 5 Colors Minimum*/
+    --color-tree: #005530;
+    --color-red: #880000;
+    --color-mint: #80ffa0;
+    --color-bright-red: #ff0000;
+    --color-manila: #fffaea;
 }
-
-/*
-                RESET BOX TEMPLATE
-*/
 
 * {
     margin: 0;
