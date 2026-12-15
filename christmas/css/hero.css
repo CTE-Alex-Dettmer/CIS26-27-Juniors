@@ -190,7 +190,7 @@ h1 {
     display: grid;
     grid-template-columns: auto auto;
     margin: 0 auto;
-    gap: 0.875rem;
+    gap: 1rem;
 }
 
 #img-grid-container div {
