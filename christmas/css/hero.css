@@ -37,13 +37,14 @@ body {
 img {
     max-width: 350px;
 }
+
 .home-logo {
     display: flex;
     justify-content: center;
     width: 100px;
 }
 
-#navigation {
+.nav-links {
     list-style-type: none;
     display: flex;
     justify-content: space-evenly;
@@ -63,7 +64,7 @@ img {
                 );
 }
 
-#navigation li {
+.nav-links li {
     height: 35px;
     border: 4px red solid;
     border-radius: 9px;
@@ -72,21 +73,22 @@ img {
     transition: background-color 0.3s, border 0.1s;
 }
 
-#navigation li:hover {
+.nav-links li:hover {
     background-color: var(--color-red);
     border: 4px var(--color-red) solid;
 }
 
-#navigation li .link {
+.nav-links li .link {
+    text-decoration: none;
     color: var(--color-red);
     transition: color 0.3s;
 }
 
-#navigation li:hover .link {
+.nav-links li:hover .link {
     color: white;
 }
 
-#navigation li.home {
+.nav-links li.home {
     all: initial;
 }
 
@@ -206,6 +208,10 @@ footer {
     background: var(--color-tree);
 }
 
+.menu-toggle {
+    display: none;
+}
+
 @media (max-width: 760px) {
 
     .footer-links {
@@ -224,6 +230,7 @@ footer {
 
     .js .menu-toggle {
         display: block;
+
         padding: 0.45rem 1rem;
         border: 2px solid var(--color-mint);
         border-radius: 6px;
@@ -234,7 +241,7 @@ footer {
         cursor: pointer;
     }
 
-    .js #navigation {
+    .js .nav-links  {
         display: none;
         width: 100%;
         flex-direction: column;
@@ -242,11 +249,11 @@ footer {
         padding-bottom: 0.5rem;
     }
 
-    .js #navigation open {
+    .js .nav-links  open {
         display: flex;
     }
 
-    .js #navigation .santa-link {
+    .js .nav-links  .santa-link {
         text-align: center;
     }
 
