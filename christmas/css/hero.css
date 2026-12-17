@@ -199,6 +199,7 @@ h1 {
     display: flex;
 }
 
+
 #img-grid-container img {
     max-width: 100px;
     max-height: 100px;
@@ -210,51 +211,4 @@ footer {
 
 .menu-toggle {
     display: none;
-}
-
-@media (max-width: 760px) {
-
-    .footer-links {
-        grid-column: 1 / -1;
-        grid-row: 1;
-    }
-
-    .footer-columns > img {
-        width: 90px;
-    }
-
-    .graphics-strip > img {
-        width: 80px;
-        height: 80px
-    }
-
-    .js .menu-toggle {
-        display: block;
-
-        padding: 0.45rem 1rem;
-        border: 2px solid var(--color-mint);
-        border-radius: 6px;
-        background: transparent;
-        color: var(--color-mint);
-        font-family: "Nunito", sans-serif;
-        font-size: 1rem;
-        cursor: pointer;
-    }
-
-    .js .nav-links  {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: stretch;
-        padding-bottom: 0.5rem;
-    }
-
-    .js .nav-links  open {
-        display: flex;
-    }
-
-    .js .nav-links  .santa-link {
-        text-align: center;
-    }
-
 }
