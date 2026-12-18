@@ -61,7 +61,8 @@ body {
 }
 
 .nav-links li {
-    height: 35px;
+    align-content: center;
+    height: 50px;
     border: 4px red solid;
     border-radius: 9px;
     padding: 5px;
@@ -77,6 +78,7 @@ body {
 .nav-links li .link {
     text-decoration: none;
     color: var(--color-red);
+    font-size: 24px;
     transition: color 0.3s;
 }
 
@@ -150,3 +152,4 @@ article {
     font-size: 3rem;
     color: maroon;
 }
+
